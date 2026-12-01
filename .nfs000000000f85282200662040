@@ -1,0 +1,12 @@
+# 依赖许可均为 MIT / Apache-2.0 / BSD-3-Clause（契约硬要求，不用 LGPL 的 psycopg）
+# 版本为 pip-audit 扫描后的无已知漏洞版本（见 docs/dependency-scan.md）
+fastapi==0.165.0            # MIT（starlette 1.10.0，已含 PYSEC-2026-161 等修复）
+uvicorn[standard]==0.37.0   # BSD-3-Clause
+pydantic==2.14.4            # MIT
+sqlalchemy==2.0.43          # MIT（SQLAlchemy 2.x）
+alembic==1.20.1             # MIT
+pg8000==1.31.7              # BSD-3-Clause（纯 Python PostgreSQL 驱动，刻意不用 LGPL 的 psycopg/psycopg2）
+cryptography==49.0.0        # Apache-2.0 / BSD-3（AES-256-GCM）
+httpx==0.28.1               # BSD-3-Clause（TestClient 依赖）
+pytest==9.2.0               # MIT
+freezegun==1.5.5            # LGPL-3.0 —— 仅 dev/test 用途，不随运行时分发；见 docs/dependency-scan.md 说明
